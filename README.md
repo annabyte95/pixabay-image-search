@@ -26,4 +26,4 @@ The application uses the Pixabay API to search for images and dynamically displa
 
 ## Live Demo
 
-[View the application](https://annabyte95.github.io/goit-js-hw-12/)
+[View the application]([https://annabyte95.github.io/goit-js-hw-12/](https://annabyte95.github.io/pixabay-image-search/))
