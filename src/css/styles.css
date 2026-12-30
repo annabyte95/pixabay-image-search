@@ -10,6 +10,11 @@
 
 body {
   font-family: sans-serif;
+  background-color: #f8f9fc;
+}
+
+* {
+  box-sizing: border-box;
 }
 
 /* FORM */
@@ -20,13 +25,14 @@ body {
   align-items: center;
   gap: 8px;
 
-  margin-top: 36px;
-  margin-bottom: 32px;
+  margin: 36px auto 32px;
+  padding: 0 16px;
 }
 
 .form input {
-  width: 272px;
-  height: 20px;
+  width: 100%;
+  max-width: 272px;
+  height: 40px;
 
   padding: 9px 16px;
 
@@ -51,6 +57,8 @@ body {
   border: none;
   border-radius: 8px;
 
+  flex-shrink: 0;
+
   background-color: #4e75ff;
   color: #fff;
 
@@ -64,21 +72,25 @@ body {
 /* GALLERY */
 
 .gallery {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
+  display: grid;
+  grid-template-columns: 1fr;
   gap: 24px;
 
+  max-width: 1200px;
   list-style: none;
 
-  padding: 0;
+  padding: 0 16px;
   margin: 0 auto;
 }
 
 .gallery-item {
-  width: 360px;
+  min-width: 0;
 
-  border: 1px solid #808080;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  overflow: hidden;
+
+  background-color: #fff;
 }
 
 .gallery-link {
@@ -152,4 +164,20 @@ body {
 .load-more-btn:hover,
 .load-more-btn:focus {
   background-color: #6c8cff;
+}
+
+/* TABLET */
+
+@media screen and (min-width: 768px) {
+  .gallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* DESKTOP */
+
+@media screen and (min-width: 1200px) {
+  .gallery {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
 }
