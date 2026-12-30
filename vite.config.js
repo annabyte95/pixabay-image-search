@@ -6,7 +6,6 @@ import SortCss from 'postcss-sort-media-queries';
 
 export default defineConfig(({ command }) => {
   return {
-    base: '/pixabay-image-search/',
     define: {
       [command === 'serve' ? 'global' : '_global']: {},
     },
